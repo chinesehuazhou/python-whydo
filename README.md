@@ -134,6 +134,8 @@
 
 全部文章将首发在微信公众号「Python猫」里，欢迎关注：
 
+更多内容欢迎访问我的博客 [pythoncat.top](https://pythoncat.top) 与 Python 潮流周刊 [weekly.pythoncat.top](https://weekly.pythoncat.top)。
+
 ![](http://ww1.sinaimg.cn/large/68b02e3bgy1gfffh3g28lj2076076q3e.jpg)
 
 授权协议：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
